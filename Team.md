@@ -6,11 +6,11 @@
 * ReiSchneider#2035
 
 ## Manager/Lead Dev
-### Learn to do scheduling, management of team members, motivation, and communication with POs, how to communicate, regularly update the POs on the progress
+> Learn to do scheduling, management of team members, motivation, and communication with POs, how to communicate, regularly update the POs on the progress
 * Jed#1530
 
 ## Developers
-### Learn python, learn python frameworks for discord bot development, clean code, learn how to document code properly
+> Learn python, learn python frameworks for discord bot development, clean code, learn how to document code properly
 * CunningBard#9908
 * tora#1256
 * wolfy#7062
@@ -21,12 +21,12 @@
 * tetsuya#0787
 
 ## UX 
-### Learn how to create a User-friendly bot, design easy-to-understand commands, research how to provide a good user-experience for bots
+> Learn how to create a User-friendly bot, design easy-to-understand commands, research how to provide a good user-experience for bots
 * CunningBard#9908
 * Set#5172
 
 ## QAs
-### Learn how to test python apps, test discord bots, manual testing frameworks
+> Learn how to test python apps, test discord bots, manual testing frameworks
 * CunningBard#9908
 * anubis#1210
 * ジャン カロオ#3345
@@ -34,7 +34,7 @@
 * Len#5860
 
 ## DevOps / Server Operations
-### Learn how to deploy a python app/discord bot, create guidelines for development, set up initial CI/CD
+> Learn how to deploy a python app/discord bot, create guidelines for development, set up initial CI/CD
 * niverg#3666
 * voo#6115
 * ssuish#6260
