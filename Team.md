@@ -19,6 +19,8 @@
 * Orchest#2292
 * teslageek#1234
 * tetsuya#0787
+* anubis#1210
+* voo#6115
 
 ## UX 
 > Learn how to create a User-friendly bot, design easy-to-understand commands, research how to provide a good user-experience for bots
@@ -28,7 +30,7 @@
 ## QAs
 > Learn how to test python apps, test discord bots, manual testing frameworks
 * CunningBard#9908
-* anubis#1210
+
 * ジャン カロオ#3345
 * Set#5172
 * Len#5860
@@ -36,6 +38,6 @@
 ## DevOps / Server Operations
 > Learn how to deploy a python app/discord bot, create guidelines for development, set up initial CI/CD
 * niverg#3666
-* voo#6115
 * ssuish#6260
 * CunningBard#9908
+* voo#6115
