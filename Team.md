@@ -6,7 +6,7 @@
 * ReiSchneider#2035
 
 ## Manager/Lead Dev
-### Learn to do scheduling, management of team members, motivation, and communication with POs, how to communicate
+### Learn to do scheduling, management of team members, motivation, and communication with POs, how to communicate, regularly update the POs on the progress
 * Jed#1530
 
 ## Developers
