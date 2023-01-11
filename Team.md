@@ -30,7 +30,6 @@
 ## QAs
 > Learn how to test python apps, test discord bots, manual testing frameworks
 * CunningBard#9908
-
 * ジャン カロオ#3345
 * Set#5172
 * Len#5860
@@ -41,3 +40,4 @@
 * ssuish#6260
 * CunningBard#9908
 * voo#6115
+* Len#5860
