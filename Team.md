@@ -1,4 +1,4 @@
-# Sprint 1 Roles
+# Sprint 1
 
 ## Project Owners
 * Alien51#7692
