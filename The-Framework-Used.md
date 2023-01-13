@@ -23,7 +23,7 @@
     * Hikari is still in Beta and we aren't willing to gamble a Jollibee meal for a non-production ready lib
 
 # Why We Picked Dicord.py
-Discord py is a beginner-friendly library, It is easy to use and doesn't have that much bloat and we had programmers who had experience with it
+Discord py is a beginner-friendly library, It is easy to use, doesn't have that much bloat and we had programmers who had experience with it
 
 but honestly speaking our Tech Lead didn't want to use a Lib other than Discord py(And I didn't wanna get more responsibilities to fight for other libs)
 
