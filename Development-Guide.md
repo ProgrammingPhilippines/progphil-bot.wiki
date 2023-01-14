@@ -8,7 +8,7 @@ Create a `.env` file outside the bot folder
 │   poetry.lock
 │   pyproject.toml
 │   README.md
-│   token.env  # here
+│   .env  # here
 └───bot
     │   config.py
     │   main.py
