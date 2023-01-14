@@ -64,7 +64,7 @@ async def test(self, interaction: Interaction, ...):
 We will put our decorator utility functions in here.
 
 Contents:
-- is_staff
+- [is_staff](https://github.com/ProgrammingPhilippines/progphil-bot/wiki/Development-Guide/#is_staff)
 <br/>
 
 #### is_staff
