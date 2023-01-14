@@ -1,5 +1,5 @@
 # Setting Up
-### TOKEN
+## TOKEN
 Create a `.env` file outside the bot folder
 ```
 │   .gitignore
@@ -21,16 +21,16 @@ Create a `.env` file outside the bot folder
 Then write 
 token="ur discord token here, change this ofc"
 
-### ABOUT COGS
+## ABOUT COGS
 Inside `cogs/` folder, we will put our Cogs in there. 
 
 ### ABOUT UTILS FOLDER
-At bot/utils, we'll put our utility/helper functions in there.
+- [decorators.py](https://github.com/ProgrammingPhilippines/progphil-bot/wiki/Development-Guide/#decorators)
 
-### ABOUT MAIN
+## ABOUT MAIN
 The only things we should put inside `main.py` are the things needed to setup the bot.
 
-### CONFIGURATIONS
+## CONFIGURATIONS
 We have a configurations file named `config.yml` (DO NOT TOUCH THIS, this will be our production configurations). Since all developers have their own instance of the bot, you ***have*** to create your own config file at the root folder of our project. with the explicit name of `user-config.yml` and put copy the configs inside `config.yml` then change the configurations to suit your bot instance.
 
 Example, inside your `user-config.yml` file. 
@@ -58,3 +58,37 @@ async def test(self, interaction: Interaction, ...):
     ...
 ```
 
+# Documentations
+## UTILITY FUNCTIONS
+### decorators
+We will put our decorator utility functions in here.
+
+Contents:
+- is_staff
+<br/>
+
+#### is_staff
+A decorator for checking if the command invoker is a staff.
+```py
+def is_staff():
+    """
+    Example:
+        @is_staff()
+        @command(description='Bans a member')
+        @describe(member='the member to ban')
+        async def ban(interaction: discord.Interaction, member: discord.Member):
+            await interaction.response.send_message(f'Banned {member}')
+    """
+    def predicate(interaction: Interaction) -> bool:
+        staff = False
+
+        for id_ in Moderation.staff_roles:
+            role = interaction.guild.get_role(id_) 
+
+            if role in interaction.user.roles:
+                staff = True
+                break # Break the loop and continue the command if the invoker is a staff
+
+        return staff
+    return app_commands.check(predicate)
+```
