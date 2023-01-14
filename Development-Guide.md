@@ -25,7 +25,7 @@ token="ur discord token here, change this ofc"
 Inside `cogs/` folder, we will put our Cogs in there. 
 
 ### ABOUT UTILS FOLDER
-At bot/utils, dun natin ilalagay mga utility stuff natin, helper functions and stuff
+At bot/utils, we'll put our utility/helper functions in there.
 
 ### ABOUT MAIN
 The only things we should put inside `main.py` are the things needed to setup the bot.
