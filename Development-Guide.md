@@ -62,6 +62,7 @@ async def test(self, interaction: Interaction, ...):
 ## UTILITY FUNCTIONS
 ### decorators
 We will put our decorator utility functions in here.
+You can refer to [this](https://discordpy.readthedocs.io/en/stable/interactions/api.html#checks) if you want to make your own decorator.
 
 Contents:
 - [is_staff](https://github.com/ProgrammingPhilippines/progphil-bot/wiki/Development-Guide/#is_staff)
