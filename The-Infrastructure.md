@@ -56,10 +56,10 @@ The ProgPhil Bot image can be found in this [repo](https://hub.docker.com/reposi
 
 Assuming you already made changes in the codebase or dependencies and wanted to update the bot.
 
-1. First, pull the image using `docker pull <hub-user>/<repo-name>[:tag-name]`.
-2. Build the new image by running this command: `docker build -t <hub-user>/<repo-name> .` 
-3. Re-tagging the image with latest tag using `docker tag <image-name> <hub-user>/<repo-name>[:latest]`
-4. Pushing the image to the docker repository `docker push <hub-user>/<repo-name>:<tag>`. 
+1. First, pull the image using `docker pull <username>/<repo-name>[:tag-name]`.
+2. Build the new image by running this command: `docker build -t <username>/<repo-name> .` 
+3. Re-tagging the image with latest tag using `docker tag <image-name> <username>/<repo-name>[:latest]`
+4. Pushing the image to the docker repository `docker push <username>/<repo-name>:<tag>`. 
 
 ⚠️ **Docker must be running in the background in order to run docker commands.**
 
@@ -76,6 +76,51 @@ Assuming you already made changes in the codebase or dependencies and wanted to 
 After you built the image, assuming you don't have any containers made, we are gonna create one and run it.
 
 **Optional:** You can try to build and run containers in our remote testing server via SSH. You can look at the documentation about our remote server [here]().
+
+**Building and running container using the image**
+
+We are creating the container from the image we built before. This container can be easily deployed and run in our server with less memory and space used. You can access the app inside the container while running but if we want to change something inside our container it will be easy if we just make changes in our repo, build the image, delete the previous container, build and run the new container. This process can be done in seconds so there's no need to worry.
+
+In this context we are building the container, pass the discord token, and run it. This command will do both the building of the container and running it.
+
+```
+docker run -d --name <container-name> -env token=discord-token <username>/<repo-name>:<tag>
+```
+
+Flags description:
+
+`-d` - Run the container in the background.
+
+`--name` - Naming the container.
+
+`-env` - Required field for the discord bot in the container to run. `token=discord-token` will be pass as `.env` in the container.
+
+⚠️ **Discord Token in the CI/CD will be pass via Github Secrets through Github Actions, don't write the token anywhere in the codebase.**
+
+You can see all running containers using this command: `docker ps`.
+
+Alternatively, if you want to see all containers exist in your desktop/remote server: `docker ps -a`.
+
+If there's any changes in the repo or the dependencies we must restart the container by removing the previously running and replacing it with the new container built with new image base on the new codebase.
+
+To do this we will run set of commands:
+
+```
+docker stop <container-name> 
+docker rm <container-name>
+```
+
+Alternatively, you can do this on single command by forcing it using `-f` flag:
+
+```
+docker rm -f <container-name>
+```
+
+After stopping and removing the container, we have to run the new container with latest image:
+
+```
+docker run -d --name <container-name> -env token=discord-token <username>/<repo-name>:<tag>
+```
  
 ***
 
