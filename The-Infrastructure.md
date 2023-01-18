@@ -67,6 +67,8 @@ Assuming you already made changes in the codebase or dependencies and wanted to 
 
 ⚠️ **Don't forget '.' after the image name.**
 
+⚠️ **<username> refers to the hub-user you pulling into.**
+
 ***
 
 ### Building and running the Docker Container
