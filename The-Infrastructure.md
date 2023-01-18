@@ -22,7 +22,7 @@ Current Docker workflow
 
 You need to install Docker Desktop first. Check the link given below on how to get Docker into your desktop. You must sign in in the Docker Hub in order for you to use Docker. 
 
-** Download Links **
+**Download Links**
 
 [Linux installation](https://docs.docker.com/desktop/install/linux-install/)
 
