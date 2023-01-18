@@ -65,7 +65,7 @@ Assuming you already made changes in the codebase or dependencies and wanted to 
 
 ⚠️ **It is recommended to login first at once in the docker cli before running commands.**
 
-⚠️ **Don't forget '.' after the image name.**
+⚠️ **Don't forget '.' after the username/repo-name on docker build.**
 
 ⚠️ **username refers to the hub-user you pulling into.**
 
