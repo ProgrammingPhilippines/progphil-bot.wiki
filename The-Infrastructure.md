@@ -118,11 +118,13 @@ Alternatively, you can do this on single command by forcing it using `-f` flag:
 docker rm -f <container-name>
 ```
 
-After stopping and removing the container, we have to run the new container with latest image:
+After stopping and removing the container, we have to run the new container with latest built image:
 
 ```
 docker run -d --name <container-name> -env token=discord-token <username>/<repo-name>:<tag>
 ```
+
+⚠️ ** You must build the latest image before running docker-run command, otherwise it will run the old snapshot of the repo.**
  
 ***
 
