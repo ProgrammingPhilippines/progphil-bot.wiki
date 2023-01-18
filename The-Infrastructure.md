@@ -124,7 +124,7 @@ After stopping and removing the container, we have to run the new container with
 docker run -d --name <container-name> -env token=discord-token <username>/<repo-name>:<tag>
 ```
 
-⚠️ ** You must build the latest image before running docker-run command, otherwise it will run the old snapshot of the repo.**
+⚠️ **You must build the latest image before running docker-run command, otherwise it will run the old snapshot of the repo.**
  
 ***
 
