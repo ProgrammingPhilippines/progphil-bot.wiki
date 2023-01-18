@@ -62,7 +62,9 @@ Assuming you already made changes in the codebase or dependencies and wanted to 
 4. Pushing the image to the docker repository `docker push <hub-user>/<repo-name>:<tag>`. 
 
 ⚠️ **Docker must be running in the background in order to run docker commands.**
+
 ⚠️ **It is recommended to login first at once in the docker cli before running commands.**
+
 ⚠️ **Don't forget '.' after the image name.**
 
 ***
