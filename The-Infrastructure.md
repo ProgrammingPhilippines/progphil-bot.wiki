@@ -11,7 +11,7 @@ flowchart TB;
     B --> | uploads to | C[(DockerHub Repo)]
     C --> | connect to server via SSH | D(Pull latest image)
     D --> E(Build docker image and restart container)
-    F[/Docker Token/] --> | pass via env | E
+    F[/Discord Token/] --> | pass via env | E
     E --> G(Updated running Discord Bot)
 ```
 Current Docker workflow 
