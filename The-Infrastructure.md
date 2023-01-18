@@ -70,6 +70,12 @@ Assuming you already made changes in the codebase or dependencies and wanted to 
 ***
 
 ### Building and running the Docker Container
+
+ℹ️ **This is process is already automated in CI/CD**
+
+After you built the image, assuming you don't have any containers made, we are gonna create one and run it.
+
+**Optional:** You can try to build and run containers in our remote testing server via SSH. You can look at the documentation about our remote server [here]().
  
 ***
 
