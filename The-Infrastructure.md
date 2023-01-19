@@ -83,10 +83,10 @@ After you built the image, assuming you don't have any containers made, we are g
 
 We are creating the container from the image we built before. This container can be easily deployed and run in our server with less memory and space used. You can access the app inside the container while running but if we want to change something inside our container it will be easy if we just make changes in our repo, build the image, delete the previous container, build and run the new container. This process can be done in seconds so there's no need to worry.
 
-In this context we are building the container, pass the discord token, and run it. This command will do both the building of the container and running it.
+In this context we are building the container and run it. This command will do both the building of the container and running it.
 
 ```
-docker run -d --name <container-name> -env token=discord-token <username>/<repo-name>:<tag>
+
 ```
 
 Flags description:
@@ -121,7 +121,7 @@ docker rm -f <container-name>
 After stopping and removing the container, we have to run the new container with latest built image:
 
 ```
-docker run -d --name <container-name> -env token=discord-token <username>/<repo-name>:<tag>
+
 ```
 
 ⚠️ **You must build the latest image before running docker-run command, otherwise it will run the old snapshot of the repo.**
