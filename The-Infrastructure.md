@@ -1,10 +1,10 @@
 # The ProgPhil Discord Bot Infrastructure
 
+Infrastructrue and CI/CD pipeline as of Sprint 1
+
 ℹ️ "Progphil Bot" or "Bot" will be referred to ProgPhil Discord Bot itself.
 
 ℹ️ "Server" will refer to "remote server" or "hosted server", not "discord server".
-
-As of Sprint 1
 
 ## The Infrastructure Overview
 
