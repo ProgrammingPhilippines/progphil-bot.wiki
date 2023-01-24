@@ -1,6 +1,7 @@
 # The ProgPhil Discord Bot Infrastructure
 
 ℹ️ "Progphil Bot" or "Bot" will be referred to ProgPhil Discord Bot itself.
+
 ℹ️ "Server" will refer to "remote server" or "hosted server", not "discord server".
 
 As of Sprint 1
