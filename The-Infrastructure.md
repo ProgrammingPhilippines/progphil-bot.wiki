@@ -83,7 +83,9 @@ RUN poetry config virtualenvs.create false \
 
 The remaining commands include putting the source code on `/progphil-bot` directory, and the CMD will run our bot.
 
- 
+Why not Docker Compose?
+
+- Due to the current nature of the bot as a standalone container app, we don't need to configure it using a docker compose. Docker compose will be utilized when we evolved our bot that will use multiple containers and needs to be orchestrate. 
 
 ### Building Docker Images
 
