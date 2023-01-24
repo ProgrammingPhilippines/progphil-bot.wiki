@@ -33,7 +33,9 @@ The Operations team will be utilizing the docker container in maintaining, stabi
 
 ### Dockerfile, Dockerignore and Why not Docker Compose?
 
-The Dockerfile is like a blueprint, where Docker can read instructions on how to build a Docker image. It includes instructions which operating system will be used, what programming language, dependencies, or libraries are need to be installed to run the ProgPhil Bot, and other specific operations on how we will manage our images, containers, and the bot inside it. Dockerignore on other hand functions like gitignore, which excludes files and directories to ignore in the code when building the image.
+The **Dockerfile** is like a blueprint, where Docker can read instructions on how to build a Docker image. It includes instructions which operating system will be used, what programming language, dependencies, or libraries are need to be installed to run the ProgPhil Bot, and other specific operations on how we will manage our images, containers, and the bot inside it. 
+
+**Dockerignore** on other hand functions like gitignore, which excludes files and directories to ignore in the code when building the image.
 
 This is the current Dockerfile: [Dockerfile](https://github.com/ProgrammingPhilippines/progphil-bot/blob/main/Dockerfile)
 
@@ -83,7 +85,7 @@ RUN poetry config virtualenvs.create false \
 
 The remaining commands include putting the source code on `/progphil-bot` directory, and the CMD will run our bot.
 
-Why not Docker Compose?
+**Why not Docker Compose?**
 
 - Due to the current nature of the bot as a standalone container app, we don't need to configure it using a docker compose. Docker compose will be utilized when we evolved our bot that will use multiple containers and needs to be orchestrate. 
 
