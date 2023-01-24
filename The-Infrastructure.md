@@ -83,7 +83,7 @@ RUN poetry config virtualenvs.create false \
     && poetry install --no-dev
 ```
 
-The remaining commands include putting the source code on `/progphil-bot` directory, and the CMD will run our bot.
+The remaining commands include putting the source code on `/progphil-bot` directory, and the CMD whose function is to run the bot.
 
 **Why not Docker Compose?**
 
