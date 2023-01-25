@@ -91,11 +91,26 @@ The remaining commands include putting the source code on `/progphil-bot` direct
 
 ### Building Docker Images
 
+```
+docker build -t <image-name> .
+```
 
+`-t` optional, used to tag image in this form: <image-name>:<tag>.
+`--build-args` optional, here we pass our build-time variable e.g. `token`.  
+
+We can run `docker build` to build image from our `dockerfile`. The same command is also used when we want to update our image based on our current repository.
 
 ### Building and Running Docker Containers
 
+```
+docker run --env token=discord_token_value -it -d  --name <container-name> <image-name>
+```
 
+`--env` required for discord bot to run. We used to pass the discord token to our code through `.env` file during runtime. 
+`-d` required. Run the container in detached mode.
+`--name` optional. Name the container.
+
+For the bot to actually run, we have to build and start our container using `docker run`. This command alone will build and run the container from our images. Inside the container is where our code for the bot runs and it is isolated. 
 
 ***
 
