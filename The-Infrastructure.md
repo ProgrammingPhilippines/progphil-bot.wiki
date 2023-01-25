@@ -112,6 +112,18 @@ docker run --env token=discord_token_value -it -d  --name <container-name> <imag
 
 For the bot to actually run, we have to build and start our container using `docker run`. This command alone will build and run the container from our images. Inside the container is where our code for the bot runs and it is isolated. 
 
+### Updating the Image and Rebuilding the Container
+
+```
+docker stop <previously-running-container>
+docker rm <previously-running-container>
+docker build -t <new-image-name> .
+docker run --env token=discord_token_value -it -d  --name <container-name> <image-name>
+docker image prune -f
+```
+
+To update our image and the container, we must stop first the currently running docker container before rebuilding using `docker stop`. Then, we remove it using `docker rm` in order for us to replace it we the new container built with new image. We will use `docker run` to build and run the new container from the updated image we just built using `docker build`. Lastly, we remove any unused image or container.
+
 ***
 
 ## The CI/CD Pipeline
@@ -121,3 +133,5 @@ The current CI/CD Pipeline
 ```mermaid
     
 ```
+
+As of sprint 1, we, the operations is using the Github Actions in delivering the CI/CD Pipeline. We have deployed 2 initial automations that will run in parallel. First, is the [Pylint Checks](https://github.com/ProgrammingPhilippines/progphil-bot/blob/main/.github/workflows/main.yml). The purpose of the Pylint Checks is to scan and check all pushed commits if there's any syntax errors or [PEP8](https://peps.python.org/pep-0008/) python coding convention violation. The second one [Docker CICD](https://github.com/ProgrammingPhilippines/progphil-bot/blob/main/.github/workflows/docker-ci.yml) handles both the continuous integration and continuous deployment of the repository. In the deployment of the bot, we used git to pull latest changes from our repository and we did the updating images, and building and running the dev container.
