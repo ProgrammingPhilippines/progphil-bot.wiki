@@ -8,9 +8,27 @@ Infrastructrue and CI/CD pipeline as of Sprint 1
 
 ## The Infrastructure Overview
 
-The Current ProgPhil Discord Bot Diagram
+### The ProgPhil Discord Bot Diagram
+
+We follow Trunk Based Development as our git branching model. It eliminates long-lived branches and the possibility of having merging conflicts by committing only to one single branch or 'trunk'. Therefore all the development, testing, and bug fixing only happen to the main branch of the repo. Developers doesn't develop in the release branch, each release branch only contains the specific version of the repo and only deleted when it is out-of-support. In the case of bug-fixes, the development and the fixing of the bugs only happen in the main, then it is cherry-picked to release branch as a sub-version of initial release in that branch i.e. 1.2.0 -> 1.2.1.  
 
 ```mermaid
+---
+title: ProgPhil Discord Bot Diagram
+---
+gitGraph
+  commit id: "init"
+  commit id: "a"
+  commit id: "b"
+  branch release/2023-1
+  checkout main
+  commit id: "c"
+  commit id: "d"
+  checkout release/2023-1
+  cherry-pick id: "c" tag: "v1.0.1"
+  checkout main
+  commit id: "e"
+ 
 
 ```
 
@@ -134,7 +152,15 @@ To update our image and the container, we must stop first the currently running 
 The current CI/CD Pipeline
 
 ```mermaid
+
+
     
 ```
 
-As of sprint 1, we, the operations is using the Github Actions in delivering the CI/CD Pipeline. We have deployed 2 initial automations that will run in parallel. First, is the [Pylint Checks](https://github.com/ProgrammingPhilippines/progphil-bot/blob/main/.github/workflows/main.yml). The purpose of the Pylint Checks is to scan and check all pushed commits if there's any syntax errors or [PEP8](https://peps.python.org/pep-0008/) python coding convention violation. The second one [Docker CICD](https://github.com/ProgrammingPhilippines/progphil-bot/blob/main/.github/workflows/docker-ci.yml) handles both the continuous integration and continuous deployment of the repository. In the deployment of the bot, we used git to pull latest changes from our repository and we did the updating images, and building and running the dev container.
+As of sprint 1, we, the operations is using the Github Actions in delivering the CI/CD Pipeline. We have deployed 2 initial automations that will run in parallel. 
+
+First, is the [Pylint Checks](https://github.com/ProgrammingPhilippines/progphil-bot/blob/main/.github/workflows/main.yml). The purpose of the Pylint Checks is to scan and check all pushed commits if there's any syntax errors or [PEP8](https://peps.python.org/pep-0008/) python coding convention violation. 
+
+The second one [Docker CICD](https://github.com/ProgrammingPhilippines/progphil-bot/blob/main/.github/workflows/docker-ci.yml) handles both the continuous integration and continuous deployment of the repository. In the deployment of the bot, we used git to pull latest changes from our repository and we did the updating images, and building and running the dev container.
+
+Lastly, we have the release automation which only triggered on push on release branches with the pattern similar to `release/2023-1` or `release/2024-12`. Upon triggering this action it will create a release conforming into [semver](https://semver.org) versioning strategy, and deploys it to the remote server as production inside the production container. The release automation utilizes `google-github-actions/release-please-actionv3` in which it automatically create `Changelog.md` and in order for it track changes in the repo, **Every commit** must follow [conventional-commits](https://www.conventionalcommits.org/en/v1.0.0/) commit convention.
