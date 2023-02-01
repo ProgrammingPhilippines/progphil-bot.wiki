@@ -21,7 +21,7 @@ gitGraph
   commit id: "a"
   commit id: "b"
   branch release/2023-1
-  commit id: "checkout" tag: "v1.2.0"
+  commit id: "release" tag: "v1.2.0"
   checkout main
   commit id: "bug fix"
   commit id: "d"
@@ -32,6 +32,10 @@ gitGraph
  
 
 ```
+
+ℹ️ `release` commit is just a representation of release action that generates a release upon create of `release/xxxx-*` branches, not an actual commit in the branch.
+
+ℹ️ Only cherry-pick commits in the `release/xxxx-*` branches are allowed, and these commits will be subversions of original commits. 
 
 ***
 
@@ -154,8 +158,22 @@ The current CI/CD Pipeline
 
 ```mermaid
 
+flowchart TB
+  codechanges(Code changes) --> | latest tested commit | releasebr(create release branch)
+  releasebr --> | triggers auto-release | release(releases new version)
+  release --> ssh(connects to server)
+  ssh --> | if prod | dockerprod(create and updates prod container)
+  dockerprod --> dcserv(updates discord bot in the ProgPhil discord server)
+  codechanges --> | on pr on main | pylint(triggers pylint checks)
+  codechanges --> | on push on main | pylint
+  pylint --> | triggers Docker CICD | ssh
+  ssh --> | if dev | dockerdev(create and updates dev container)
+  dockerdev --> dctest(updates discord bot in the discord testing server)
+  dctest --> testing(Testing and Quality Assurance)
+  testing --> | commits on main/trunk | codechanges
+   
+  
 
-    
 ```
 
 As of sprint 1, we, the operations is using the Github Actions in delivering the CI/CD Pipeline. We have deployed 2 initial automations that will run in parallel. 
