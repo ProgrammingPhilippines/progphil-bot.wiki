@@ -21,11 +21,12 @@ gitGraph
   commit id: "a"
   commit id: "b"
   branch release/2023-1
+  commit id: "checkout" tag: "v1.2.0"
   checkout main
-  commit id: "c"
+  commit id: "bug fix"
   commit id: "d"
   checkout release/2023-1
-  cherry-pick id: "c" tag: "v1.0.1"
+  cherry-pick id: "bug fix" tag: "v1.2.1"
   checkout main
   commit id: "e"
  
