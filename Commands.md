@@ -18,6 +18,7 @@ If the `mention` parameter is used, you will have to format your announcement wi
 $user - Users
 $role - Roles
 $channel - Any kind of channel
+@everyone - To mention everyone
 -------------------------------
 Example:
 
