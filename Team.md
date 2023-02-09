@@ -13,12 +13,13 @@
 * tora#1256 (BE)
 * ssuish#6260 (FE)
 * anubis#1210 (BE)
-* Set#5172 (BE)
+
 
 ## QAs
 * Len#5860
 * CunningBard#9908
 * Soybean15#4941
+* Set#5172
 
 ## DevOps / Server Operations
 * CunningBard#9908
