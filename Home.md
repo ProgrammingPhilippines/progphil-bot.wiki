@@ -10,3 +10,4 @@ Welcome to the progphil-bot wiki!
 * [Jiseeeh](https://github.com/Jiseeeh) (Jiseeeh#3345)
 * [allendlr](https://github.com/allendlr) (Len#5860)
 * [ssuish](https://github.com/ssuish) (ssuish#6260)
+* [E-V-Castillo](https://github.com/E-V-Castillo) (Set#5172)
