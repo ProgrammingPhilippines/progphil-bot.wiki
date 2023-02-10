@@ -10,7 +10,7 @@
 
 ## Developers (BE/FE)
 * Jiseeeh#3345 (FE)
-* tora#1256 (BE)
+* tora#1256 (FE)
 * ssuish#6260 (FE)
 * anubis#1210 (BE)
 
