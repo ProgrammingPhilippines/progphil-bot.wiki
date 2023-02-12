@@ -1,5 +1,5 @@
 # Setting Up
-## TOKEN
+## Token
 Create a `.env` file outside the bot folder
 ```
 │   .gitignore
@@ -21,16 +21,16 @@ Create a `.env` file outside the bot folder
 Then write 
 token="ur discord token here, change this ofc"
 
-## ABOUT COGS
+## Cogs
 Inside `cogs/` folder, we will put our Cogs in there. 
 
-### ABOUT UTILS FOLDER
+### Utilities
 - [decorators.py](https://github.com/ProgrammingPhilippines/progphil-bot/wiki/Development-Guide/#decorators)
 
-## ABOUT MAIN
+## Main file
 The only things we should put inside `main.py` are the things needed to setup the bot.
 
-## CONFIGURATIONS
+## Configurations
 We have a configurations file named `config.yml` (DO NOT TOUCH THIS, this will be our production configurations). Since all developers have their own instance of the bot, you ***have*** to create your own config file at the root folder of our project. with the explicit name of `user-config.yml` and copy the configs inside `config.yml` then change the configurations to suit your bot instance.
 
 Example, inside your `user-config.yml` file. 
@@ -59,7 +59,7 @@ async def test(self, interaction: Interaction, ...):
 ```
 
 # Documentations
-## UTILITY FUNCTIONS
+## Utility functions
 ### decorators
 We will put our decorator utility functions in here.
 You can refer to [this](https://discordpy.readthedocs.io/en/stable/interactions/api.html#checks) if you want to make your own decorator.
