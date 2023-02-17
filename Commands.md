@@ -1,4 +1,9 @@
 # ProgPH Bot Commands
+Categories:
+- [Announcements](#Announcements)
+- [AutoResponder](#AutoResponder)
+
+
 Bracket meanings:
 ```
 <> - required
@@ -36,4 +41,30 @@ You can have more than 1 type of tag if you wish.
 /shout <channel> <message>
 
 Sends a one line announcement to the specified channel.
+```
+
+### AutoResponder
+
+/add
+```
+/responder add <response_type>
+
+Adds a trigger message and a response message for the auto responder feature.
+Response Types:
+-------------------------------
+reply - The bot will reply when responding to the trigger
+regular - The bot will send a regular message when triggered
+-------------------------------
+```
+
+<br/>
+/responder all
+```
+Views all trigger message and their respective responses
+```
+
+<br/>
+/responder delete
+```
+Deletes a certain trigger from the database, the bot will send a selection view for the user to freely pick the trigger they want to remove.
 ```
