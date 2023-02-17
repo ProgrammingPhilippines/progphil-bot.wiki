@@ -58,13 +58,14 @@ regular - The bot will send a regular message when triggered
 ```
 
 <br/>
-/responder all
-```
-Views all trigger message and their respective responses
-```
+/all
 
-<br/>
-/responder delete
 ```
-Deletes a certain trigger from the database, the bot will send a selection view for the user to freely pick the trigger they want to remove.
+Views all trigger message and their respective responses.
+```
+<br/>
+/delete
+
+```
+Deletes triggers from the database, the bot will send a selection view for the user to freely pick the trigger they want to remove.
 ```
