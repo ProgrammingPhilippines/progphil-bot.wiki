@@ -2,6 +2,7 @@
 Categories:
 - [Announcements](#Announcements)
 - [AutoResponder](#AutoResponder)
+- [Trivia](#Trivia)
 
 
 Bracket meanings:
@@ -63,9 +64,39 @@ regular - The bot will send a regular message when triggered
 ```
 Views all trigger message and their respective responses.
 ```
+
 <br/>
 /delete
 
 ```
 Deletes triggers from the database, the bot will send a selection view for the user to freely pick the trigger they want to remove.
+```
+
+### Trivia
+
+<br>
+/setup
+
+```
+/trivia setup <channel> <schedule>
+
+Sets up the trivia module, this command can only be used once
+```
+
+<br>
+/schedule
+
+```
+/trivia schedule <schedule>
+
+Updates the schedule of the trivia message, can't be used if the trivia module is not set up. Time is at 24hour format
+```
+
+<br>
+/channel
+
+```
+/trivia channel <channel>
+
+Updates the channel of the trivia message, can't be used if the trivia module is not set up.
 ```
