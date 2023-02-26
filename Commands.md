@@ -3,6 +3,7 @@ Categories:
 - [Announcements](#Announcements)
 - [AutoResponder](#AutoResponder)
 - [Trivia](#Trivia)
+- [AutoTagging](#AutoTagging)
 
 
 Bracket meanings:
@@ -99,4 +100,33 @@ Updates the schedule of the trivia message, can't be used if the trivia module i
 /trivia channel <channel>
 
 Updates the channel of the trivia message, can't be used if the trivia module is not set up.
+```
+
+### AutoTagging
+/add
+
+```
+/helpers add
+
+Adds helpers to the database, a view with 2 selection items will pop up. You will pick which roles/users u want to add as helper.
+```
+
+<br/>
+/all
+
+```
+/helpers all
+
+Views all helpers saved on the database.
+```
+
+<br/>
+/remove
+
+```
+/helpers remove <helper_id>
+
+Removes a helper from the database.
+
+You can get the helper id when you do /helpers view
 ```
