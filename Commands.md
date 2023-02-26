@@ -102,6 +102,15 @@ Updates the schedule of the trivia message, can't be used if the trivia module i
 Updates the channel of the trivia message, can't be used if the trivia module is not set up.
 ```
 
+<br>
+/config
+
+```
+/trivia config
+
+Shows the current trivia configuration
+```
+
 ### AutoTagging
 /add
 
