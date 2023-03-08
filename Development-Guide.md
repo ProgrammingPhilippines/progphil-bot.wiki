@@ -8,7 +8,6 @@ Example, inside your `user-config.yml` file.
 bot:
   prefix: "!"
   token: !ENV "token"
-  staff_roles: [] # Put all the mod roles (Role IDs of Moderator Roles) of your `server` inside this. We'll use it for testing administrator commands [925396246208860170, ...]
 
 database:
   database:
@@ -16,6 +15,9 @@ database:
   host: !ENV "db_host"
   user: !ENV "db_user"
   password: !ENV "db_pass"
+
+guild:
+  staff_roles: [] # Put all the mod roles (Role IDs of Moderator Roles) of your `server` inside this. We'll use it for testing administrator commands [925396246208860170, ...]
 ```
 
 ## Environment Variables
