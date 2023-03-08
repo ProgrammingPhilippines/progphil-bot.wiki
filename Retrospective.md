@@ -4,7 +4,7 @@
 - tbh  we're Too dependent on lead
 - ~~Deciding who gets to work on what file to avoid future merge conflicts.~~
 - need to improve deployment workflow 
-- Want to add Logging but im in QA 
+- Test framework for slash commands
 
 ## Sprint 2
  [2023S2] Progphil-Bot
