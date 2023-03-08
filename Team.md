@@ -1,3 +1,31 @@
+# Sprint 3
+
+## Project Owners
+* Alien51#7692
+* niverg#3666
+* ReiSchneider#2035
+
+## Manager/Lead Dev
+* Jed#1530 (BE)
+
+## Developers (BE/FE)
+* Jiseeeh#3345 (FE)
+* tora#1256 (BE/FE)
+* ssuish#6260 (FE)
+* anubis#1210 (BE)
+
+## QAs
+* Len#5860
+* CunningBard#9908
+* Soybean15#4941
+* Set#5172
+
+## DevOps / Server Operations
+* CunningBard#9908
+* ssuish#6260
+* voo#6115
+
+***
 # Sprint 2
 
 ## Project Owners
