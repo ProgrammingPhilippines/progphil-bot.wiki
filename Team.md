@@ -17,7 +17,6 @@
 ## QAs
 * Len#5860
 * CunningBard#9908
-* Soybean15#4941
 * Set#5172
 
 ## DevOps / Server Operations
