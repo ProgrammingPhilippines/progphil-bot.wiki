@@ -1,4 +1,6 @@
 # Setting Up
+## After Cloning or Forking
+Go to your project terminal and type `poetry install`, (BUT make sure you have poetry installed or else it won't work.).
 
 ## Configurations
 We have a configurations file named `config.yml` (DO NOT TOUCH THIS, this will be our production configurations). Since all developers have their own instance of the bot, you ***have*** to create your own config file at the root folder of our project. with the explicit name of `user-config.yml` and copy the configs inside `config.yml` then change the configurations to suit your bot instance.
@@ -46,6 +48,12 @@ db_user="your username on your database"
 db_pass="your local db password"
 db_name="your local database name"
 ```
+
+## Database Migrations
+We also have a migration library, [yoyo](https://ollycope.com/software/yoyo/latest/).
+To migrate the database stuff to your local instance, just do `yoyo init --database postgresql//your_database_uri migrations` <- the `migrations` word here refers to the folder where the sql script files are.
+And then `yoyo list`, then `yoyo apply`.
+
 ## Cogs
 Inside `cogs/` folder, we will put our Cogs in there. 
 
