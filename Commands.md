@@ -137,3 +137,14 @@ Views all auto tags saved on the database.
 
 Toggles the feature to turn ON or OFF.
 ```
+
+<br/>
+/remove
+
+```
+/tagging remove <entry_id>
+
+Removes an auto tag from the database.
+
+You can get the entry id when you do /tagging all
+```
