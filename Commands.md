@@ -17,7 +17,7 @@ Bracket meanings:
 /announce
 
 ```
-/announce <channel> [photo=None] [mention=None]
+/announce <channel> <submission_type> [photo=None] [mention=None]
 
 Sends an announcement to a specified channel.
 If the `mention` parameter is used, you will have to format your announcement with any of the following tags:
