@@ -151,7 +151,7 @@ You can get the entry id when you do /tagging all
 ```
 
 ### Define 
-This command was made possible by this [API](https://dictionaryapi.dev/)
+This command was made possible by this [API](https://dictionaryapi.dev/) <br/>
 /word
 ```
 /define word <word>
