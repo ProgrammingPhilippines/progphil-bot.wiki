@@ -150,7 +150,7 @@ You can get the entry id when you do /tagging all
 ```
 
 ### Define 
-
+/word
 ```
 /define word <word>
 
@@ -158,6 +158,7 @@ Returns the definition of a given word. If given word has more than one definiti
 
 ```
 
+/toggle
 ```
 /define toggle
 
