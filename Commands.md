@@ -150,7 +150,17 @@ You can get the entry id when you do /tagging all
 ```
 
 ### Define 
+
+```
 /define word <word>
 
 Returns the definition of a given word. If given word has more than one definitions, returns all definitions
 
+```
+
+```
+/define toggle
+
+Toggles the command on or off. Only accessible to Admins
+
+```
