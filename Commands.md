@@ -148,3 +148,9 @@ Removes an auto tag from the database.
 
 You can get the entry id when you do /tagging all
 ```
+
+### Define 
+/define word <word>
+
+Returns the definition of a given word. If given word has more than one definitions, returns all definitions
+
