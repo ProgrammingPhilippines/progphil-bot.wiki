@@ -4,6 +4,7 @@ Categories:
 - [AutoResponder](#AutoResponder)
 - [Trivia](#Trivia)
 - [AutoTagging](#AutoTagging)
+- [Define](#Define)
 
 
 Bracket meanings:
