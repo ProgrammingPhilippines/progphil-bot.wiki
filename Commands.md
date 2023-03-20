@@ -84,6 +84,14 @@ Deletes triggers from the database, the bot will send a selection view for the u
 
 Sets up the trivia module, this command can only be used once
 ```
+<br>
+/toggle
+
+```
+/trivia toggle
+
+Toggles the feature to turn ON or OFF.
+```
 
 <br>
 /schedule
