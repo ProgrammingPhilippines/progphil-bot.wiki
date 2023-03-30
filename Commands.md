@@ -130,6 +130,24 @@ Adds auto tags to the database, a view with 2 selection items will pop up. You w
 ```
 
 <br/>
+/message
+
+```
+/tagging message
+
+Add/Update a message on a tagging forum.
+```
+
+<br/>
+/custom_messages
+
+```
+/tagging custom_messages
+
+Views all custom messages saved on the database.
+```
+
+<br/>
 /all
 
 ```
