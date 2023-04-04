@@ -5,6 +5,7 @@ Categories:
 - [Trivia](#Trivia)
 - [AutoTagging](#AutoTagging)
 - [Define](#Define)
+- [JobHiring](#JobHiring)
 
 
 Bracket meanings:
@@ -193,3 +194,46 @@ Returns the definition of a given word. If given word has more than one definiti
 Toggles the command on or off. Only accessible to Admins
 
 ```
+
+### JobHiring
+
+/config
+```
+/hiring config
+
+View the configurations for job hiring feature
+
+```
+
+/toggle
+```
+/hiring toggle
+
+Turns the feature on/off.
+
+```
+
+/setup
+```
+/hiring setup
+
+Setup the feature for the bot, (You may have to do this several times if you try to do a Once Only schedule.
+
+```
+
+/channel
+```
+/hiring channel
+
+Changes the channel to send the job hiring posts to.
+
+```
+
+/schedule
+```
+/hiring schedule
+
+Changes the schedule of the job hiring posts.
+
+```
+
