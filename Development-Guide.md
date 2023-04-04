@@ -47,6 +47,7 @@ db_host="your db host"
 db_user="your username on your database"
 db_pass="your local db password"
 db_name="your local database name"
+api_ninja="your api ninja private key"
 ```
 
 ## Database Migrations
@@ -58,7 +59,8 @@ And then `yoyo list`, then `yoyo apply`.
 Inside `cogs/` folder, we will put our Cogs in there. 
 
 ### Utilities
-- [decorators.py](https://github.com/ProgrammingPhilippines/progphil-bot/wiki/Development-Guide/#decorators)
+- [decorators.py](#decorators)
+- [utils.py](#utils)
 
 ## Main file
 The only things we should put inside `main.py` are the things needed to setup the bot.
@@ -85,7 +87,7 @@ We will put our decorator utility functions in here.
 You can refer to [this](https://discordpy.readthedocs.io/en/stable/interactions/api.html#checks) if you want to make your own decorator.
 
 Contents:
-- [is_staff](https://github.com/ProgrammingPhilippines/progphil-bot/wiki/Development-Guide/#is_staff)
+- [is_staff](#is_staff)
 <br/>
 
 #### is_staff
