@@ -1,10 +1,31 @@
 # 2023
 ## Action Items
-- Bug reporting. There must be proper documentation of all bugs.
+- ~~Bug reporting. There must be proper documentation of all bugs.~~
 - tbh  we're Too dependent on lead
 - ~~Deciding who gets to work on what file to avoid future merge conflicts.~~
-- need to improve deployment workflow 
+- ~~need to improve deployment workflow ~~
 - Test framework for slash commands
+- Fix Job Hiring Feature
+- Balance number feature tasks vs number of available QAs
+
+## Sprint 3
+[2023S2] Progphil-Bot
+
+Participants: pip, Pip, maw, CunningBard(Publiic Bard - Sir kyle), soumynona, draBgnninuC, Tora, Len, anonymous, maw, Anubis, Anon, guest, Jed, Allen, Set, dfasdf, Anonymous, Jed, Jed, Ya Void, Kyle
+
+What Went Well
+- This sprint went well because of jed did most of the tasks.  ( Anonymous )
+- Developing most of the tasks went well (most)  ( Jed )
+- Good job to the team despite of busy schedules  ( Anonymous )
+
+
+What Didn't Go Well
+- I haven't contributed anything to this sprint because i became a busy human because of school  ( Anonymous )
+- I think the number of tasks to be tested overwhelmed the number of available QAs  ( Anonymous )
+- The job hiring feature was deployed but is not available due to scraping issues  ( Anonymous )
+- I couldn't assign myself tasks since by the time i got free time(late march) the tasks were already assigned  didn't wanna do work on an assigned task since merge issues is very likely  ( guest )
+
+
 
 ## Sprint 2
  [2023S2] Progphil-Bot
