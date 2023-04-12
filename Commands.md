@@ -182,7 +182,7 @@ You can get the entry id when you do /tagging all
 This command was made possible by this [API](https://dictionaryapi.dev/) <br/>
 word
 ```
-pph-define word <word>
+pph-define <word>
 
 Returns the definition of a given word. If given word has more than one definitions, returns all definitions
 
