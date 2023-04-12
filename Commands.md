@@ -6,6 +6,7 @@ Categories:
 - [AutoTagging](#AutoTagging)
 - [Define](#Define)
 - [JobHiring](#JobHiring)
+- [AnonymousPosting](#AnonymousPosting)
 
 
 Bracket meanings:
@@ -259,3 +260,43 @@ There will be 3 types of schedules to choose from.
         mt - month(s)
 ```
 
+### AnonymousPosting
+
+/post
+```
+/anon post
+
+Post anonymously to a certain allowed channel.
+You will get a UUID pointing to your post. So make sure not to lose that.
+```
+
+/reply
+```
+/anon reply <uuid>
+
+Reply anonymously to a certain post.
+```
+
+/toggle
+```
+/anon toggle
+
+Toggle the feature.
+```
+
+/forums
+```
+/anon forums <action>
+
+Do something with forums, it can be:
+Add: Add allowed forums to for posting.
+Remove: Remove a certain forum from allowed forums.
+View All: View all allowed forums.
+```
+
+/setlogs
+```
+/anon setlogs <channel>
+
+Set a channel as a logging channel for this feature.
+```
