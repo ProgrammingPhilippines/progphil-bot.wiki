@@ -123,30 +123,12 @@ Shows the current trivia configuration
 ```
 
 ### AutoTagging
-/add
+/manage
 
 ```
-/tagging add
+/tagging manage
 
-Adds auto tags to the database, a view with 2 selection items will pop up. You will pick which roles/users u want to add to the auto tags.
-```
-
-<br/>
-/message
-
-```
-/tagging message
-
-Add/Update a message on a tagging forum.
-```
-
-<br/>
-/custom_messages
-
-```
-/tagging custom_messages
-
-Views all custom messages saved on the database.
+Add/Edit auto tags to the database, a view with 2 selection items will pop up. You will pick which role/user u want to add to the auto tags.
 ```
 
 <br/>
