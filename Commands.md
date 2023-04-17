@@ -254,7 +254,7 @@ You will get a UUID pointing to your post. So make sure not to lose that.
 
 /reply
 ```
-/anon reply <uuid>
+/anon reply
 
 Reply anonymously to a certain post.
 ```
