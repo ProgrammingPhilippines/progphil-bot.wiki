@@ -7,7 +7,7 @@ Categories:
 - [Define](#Define)
 - [JobHiring](#JobHiring)
 - [AnonymousPosting](#AnonymousPosting)
-
+- [ForumCleanup](#ForumCleanup)
 
 Bracket meanings:
 ```
@@ -281,4 +281,38 @@ View All: View all allowed forums.
 /anon setlogs <channel>
 
 Set a channel as a logging channel for this feature.
+```
+
+### ForumCleanup
+
+/forums
+```
+/forum-cleanup forums <action>
+
+Do something with forums, it can be:
+Add: Add allowed forums to for posting.
+Remove: Remove a certain forum from allowed forums.
+View All: View all allowed forums.
+```
+
+/schedule
+```
+/forum-cleanup schedule <every>
+
+Day = Once everyday
+Week = Once every week
+```
+
+/config
+```
+/forum-cleanup config
+
+Setup the configurations (only number of days before closing/locking
+```
+
+/toggle
+```
+/forum-cleanup toggle
+
+Toggle this feature
 ```
