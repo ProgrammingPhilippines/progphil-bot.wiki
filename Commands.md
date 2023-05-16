@@ -283,6 +283,13 @@ View All: View all allowed forums.
 Set a channel as a logging channel for this feature.
 ```
 
+/setbutton
+```
+/anon setbutton [message]
+
+Set a channel as a "buttons" channel for this feature where members can click to post/reply.
+```
+
 ### ForumCleanup
 
 /forums
