@@ -326,7 +326,7 @@ Toggle this feature
 ```
 
 ### DevHelpSolver
-/set-tag
+/tag
 ```
 /help-solver set-tag
 
