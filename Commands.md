@@ -8,6 +8,7 @@ Categories:
 - [JobHiring](#JobHiring)
 - [AnonymousPosting](#AnonymousPosting)
 - [ForumCleanup](#ForumCleanup)
+- [DevHelpSolver](#DevHelpSolver)
 
 Bracket meanings:
 ```
@@ -322,4 +323,26 @@ Setup the configurations (only number of days before closing/locking
 /forum-cleanup toggle
 
 Toggle this feature
+```
+
+### DevHelpSolver
+/set-tag
+```
+/help-solver set-tag
+
+Setup the tag that'll be added to the solved post.
+```
+
+/message
+```
+/help-solver message
+
+Setup the message (reminder and closing) to send to the solved post before closing or when reminding to close.
+```
+
+solved
+```
+pph-solved
+
+Mark a post as solved
 ```
