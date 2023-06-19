@@ -289,6 +289,7 @@ Set a channel as a logging channel for this feature.
 /anon setbutton [message]
 
 Set a channel as a "buttons" channel for this feature where members can click to post/reply.
+The old button will automatically get deleted when you re-invoke this command on a different channel.
 ```
 
 ### ForumCleanup
