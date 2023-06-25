@@ -9,6 +9,7 @@ Categories:
 - [AnonymousPosting](#AnonymousPosting)
 - [ForumCleanup](#ForumCleanup)
 - [DevHelpSolver](#DevHelpSolver)
+- [Welcomer](#Welcomer)
 
 Bracket meanings:
 ```
@@ -346,4 +347,24 @@ solved
 pph-solved
 
 Mark a post as solved
+```
+
+### Welcomer
+/setup
+```
+/setup <role> <channel>
+
+Setup the welcomer, `role` is the role to lookout for, when a member obtains this role, the bot finds the `channel` and welcomes them.
+```
+
+/message
+```
+/message
+
+Set a welcome message to welcome members.
+
+You can add a [mention] to your message and it will automatically get converted to a mention to the welcomed member. Note that this will only convert ONE `[mention]` other `[mention]`s will be left as is.
+Example:
+
+"Welcome to the server! [mention]" -> "Welcome to the server! <member mentioned here>
 ```
