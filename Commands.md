@@ -10,6 +10,7 @@ Categories:
 - [ForumCleanup](#ForumCleanup)
 - [DevHelpSolver](#DevHelpSolver)
 - [Welcomer](#Welcomer)
+- [PeriodicalReminder](#PeriodicalReminder)
 
 Bracket meanings:
 ```
@@ -367,4 +368,38 @@ You can add a [mention] to your message and it will automatically get converted 
 Example:
 
 "Welcome to the server! [mention]" -> "Welcome to the server! <member mentioned here>
+```
+
+
+# PeriodicalReminder
+/setup
+
+```
+/setup <member_role> <visitor_role>
+
+Setup the roles required for checking
+```
+
+/toggle
+
+```
+/toggle
+
+Toggles the feature
+```
+
+/message
+
+```
+/message
+
+Set the reminder message
+```
+
+/schedule
+
+```
+/schedule <day> <interval>
+
+Updates the schedule, day = day of the week, interval = per week or per month
 ```
