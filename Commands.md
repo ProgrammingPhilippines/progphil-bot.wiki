@@ -403,3 +403,11 @@ Set the reminder message
 
 Updates the schedule, day = day of the week, interval = per week or per month
 ```
+
+/config
+
+```
+/config
+
+View the configuration for this cog
+```
