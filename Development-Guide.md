@@ -1,4 +1,8 @@
 # Setting Up
+## Requirements
+- Python 3.10>
+- PostgreSQL
+
 ## After Cloning or Forking
 Go to your project terminal and type `poetry install`, (BUT make sure you have poetry installed or else it won't work. although).
 
