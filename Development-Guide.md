@@ -53,8 +53,7 @@ Create a `.env` file outside the bot folder. We have an .env.example file where 
 
 ## Database Migrations
 We also have a migration library, [yoyo](https://ollycope.com/software/yoyo/latest/).
-To migrate the database stuff to your local instance, just do `yoyo init --database postgresql//your_database_uri migrations` <- the `migrations` word here refers to the folder where the sql script files are.
-And then `yoyo list`, then `yoyo apply`.
+It automatically migrates your files when you run the bot.
 
 ## Cogs
 Inside `bot/cogs/` folder, we will put our Cogs in there. 
