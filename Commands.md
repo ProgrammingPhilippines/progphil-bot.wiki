@@ -329,18 +329,18 @@ Toggle this feature
 ```
 
 ### DevHelpSolver
-/tag
+/config
 ```
-/help-solver set-tag
+/help-solver config
 
-Setup the tag that'll be added to the solved post.
+Configure the feature
 ```
 
-/message
+/toggle
 ```
-/help-solver message
+/help-solver toggle
 
-Setup the message (reminder and closing) to send to the solved post before closing or when reminding to close.
+Toggle the feature
 ```
 
 solved
