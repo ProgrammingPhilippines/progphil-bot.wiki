@@ -9,7 +9,7 @@ Go to your project terminal and type `poetry install`, (BUT make sure you have p
 ## Configurations
 We have a configurations file named `config.yml` (DO NOT TOUCH THIS, this will be our production configurations). Since all developers have their own instance of the bot, you ***have*** to create your own config file at the root folder of our project. with the explicit name of `user-config.yml` and copy the configs inside `config.yml` then change the configurations to suit your bot instance.
 
-Example, inside your `user-config.yml` file. 
+Example, inside your `user-config.yml` file. (!ENV "token" means that it will get the key "token" from environment variables)
 ```yaml
 bot:
   prefix: "pph-"
