@@ -51,9 +51,24 @@ Create a `.env` file outside the bot folder. We have an .env.example file where 
 
 ```
 
+## For the `currency_api_key` value
+Go to [Currency Data API](https://apilayer.com/marketplace/currency_data-api) and subscribe to the free tier to get your token.
+
+## After setting up **.env**
+Go to [Discord Applications](https://discord.com/developers/applications) and create a new application. Next, under **Settings** on the left sidebar click **Bot** and look for **Privileged Gateway Intents.** Check **PRESENCE INTENT**, **SERVER MEMBERS INTENT**, and **MESSAGE CONTENT INTENT**
+
+## Get your bot token
+Under **Settings**, Click **Bot** and you'll see `Reset Token`, Click that and accept the confirmation. Copy the token and paste it on your **.env** 
+
+## Invite your bot to your server
+Under **Settings**, Click **OAuth2** and then **URL Generator**, Check **Bot** **application.commands** and **Administrator**. Scroll down and copy the invite link to invite the bot.
+
+## Wrapping up
+Make sure you have enabled **Developer Mode** on your discord account, you can see it at **settings > advanced** for you to be able to copy your development server's id, role's id, and so on to be put on **user-config.yml** guild values
+
 ## Database Migrations
 We also have a migration library, [yoyo](https://ollycope.com/software/yoyo/latest/).
-It automatically migrates your files when you run the bot.
+It automatically migrates your files when you run the bot (`poetry run python bot/main.py`)
 
 ## Cogs
 Inside `bot/cogs/` folder, we will put our Cogs in there. 
