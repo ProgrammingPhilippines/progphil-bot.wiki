@@ -57,11 +57,44 @@ Sends a one line announcement to the specified channel.
 ```
 /responder add <response_type>
 
-Adds a trigger message and a response message for the auto responder feature.
+Adds a trigger message and a response message for the auto-responder feature.
 Response Types:
 -------------------------------
 reply - The bot will reply when responding to the trigger
 regular - The bot will send a regular message when triggered
+-------------------------------
+Matching Types: (default: Lenient)
+-------------------------------
+1. String Matching Types
+    - Strict
+      - Entire message must match the response string exactly AS-IS
+        - Example:
+          - Responder: ml po -> bukas nalang ML
+            - MATCH: **ml po**
+            - NOT MATCH: ht**ml po**
+            - NOT MATCH: tara **ml po** tayo
+    - Strict Contains
+      - Entire message must contain the response string exactly AS-IS
+        - Example:
+          - Responder: ml po -> bukas nalang ML
+            - MATCH: **ml po**
+            - NOT MATCH: ht**ml po**
+            - MATCH: tara **ml po** tayo
+    - Lenient
+      - Entire message must contain the response string regardless of trailing and leading characters
+        - Example:
+          - Responder: ml po -> bukas nalang ML
+            - MATCH: **ml po**
+            - MATCH: ht**ml po**
+            - MATCH: tara **ml po** tayo
+    - Regex
+      - The entire message must pass as TRUE for the provided regular expression
+      - Must use RE2 RegEx
+        - Example:
+          - Responder: .\*ml p(O|o|0).* -> bukas nalang ML
+            - MATCH: **ml po**
+            - MATCH: ht**ml pO**
+            - MATCH: tara **ml p0** tayo
 -------------------------------
 ```
 
