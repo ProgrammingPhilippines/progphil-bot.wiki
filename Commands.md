@@ -11,6 +11,7 @@ Categories:
 - [DevHelpSolver](#DevHelpSolver)
 - [Welcomer](#Welcomer)
 - [PeriodicalReminder](#PeriodicalReminder)
+- [ForumAssist](#ForumAssist)
 
 Bracket meanings:
 ```
@@ -443,4 +444,36 @@ Updates the schedule, day = day of the week, interval = per week or per month
 /config
 
 View the configuration for this cog
+```
+
+### ForumAssist
+
+/new
+
+```
+/forum-assist new
+
+Creates a new configuration.
+```
+
+/edit
+
+```
+/forum-assist edit
+
+Edits an existing configuration. There is no way to add default values to channel and user selects. So you would have to pick the correct forum again before editing the configuration.
+```
+
+/list
+```
+forum-assist list
+
+Lists all configurations.
+```
+
+/delete
+```
+forum-assist delete
+
+Deletes an existing configuration.
 ```
