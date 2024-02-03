@@ -5,12 +5,10 @@ Categories:
 - [Trivia](#Trivia)
 - [AutoTagging](#AutoTagging)
 - [Define](#Define)
-- [JobHiring](#JobHiring)
 - [AnonymousPosting](#AnonymousPosting)
 - [ForumCleanup](#ForumCleanup)
 - [DevHelpSolver](#DevHelpSolver)
 - [Welcomer](#Welcomer)
-- [PeriodicalReminder](#PeriodicalReminder)
 - [ForumAssist](#ForumAssist)
 
 Bracket meanings:
@@ -215,70 +213,6 @@ Toggles the command on or off. Only accessible to Admins
 
 ```
 
-### JobHiring
-
-/config
-```
-/hiring config
-
-View the configurations for job hiring feature
-
-```
-
-/toggle
-```
-/hiring toggle
-
-Turns the feature on/off.
-
-```
-
-/setup
-```
-/hiring setup
-
-Setup the feature for the bot, (You may have to do this several times if you try to do a Once Only schedule.
-
-```
-
-/channel
-```
-/hiring channel
-
-Changes the channel to send the job hiring posts to.
-
-```
-
-/schedule
-```
-/hiring schedule
-
-Changes the schedule of the job hiring posts.
-
-There will be 3 types of schedules to choose from.
-- 1. Every day at a specific time.
-- 2. Once on a specific day (will delete the setup after it gets sent. so make sure to setup before using again.)
-- 3. Recurring
-
--------------------------------
-1. Every day at a specific time.
-    The format should be HH:MM
-
-2. Once on a specific day.
-    The format should be MM/DD/YYYY
-
-3. Recurring.
-    This is a bit tricky, but you can do something like 1d1h1m (1 day 1 hour and 1 minute)
-
-    Here are the supported labels:
-        s - second(s)
-        m - minute(s)
-        h - hour(s)
-        d - day(s)
-        wk - week(s)
-        mt - month(s)
-```
-
 ### AnonymousPosting
 
 /post
@@ -402,48 +336,6 @@ You can add a [mention] to your message and it will automatically get converted 
 Example:
 
 "Welcome to the server! [mention]" -> "Welcome to the server! <member mentioned here>
-```
-
-
-# PeriodicalReminder
-/setup
-
-```
-/setup <member_role> <visitor_role>
-
-Setup the roles required for checking
-```
-
-/toggle
-
-```
-/toggle
-
-Toggles the feature
-```
-
-/message
-
-```
-/message
-
-Set the reminder message
-```
-
-/schedule
-
-```
-/schedule <day> <interval>
-
-Updates the schedule, day = day of the week, interval = per week or per month
-```
-
-/config
-
-```
-/config
-
-View the configuration for this cog
 ```
 
 ### ForumAssist
