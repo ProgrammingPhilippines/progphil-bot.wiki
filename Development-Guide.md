@@ -7,32 +7,8 @@
 Go to your project terminal and type `poetry install`, (BUT make sure you have poetry installed or else it won't work. although).
 
 ## Configurations
-We have a configurations file named `config.yml` (DO NOT TOUCH THIS, this will be our production configurations). Since all developers have their own instance of the bot, you ***have*** to create your own config file at the root folder of our project. with the explicit name of `user-config.yml` and copy the configs inside `config.yml` then change the configurations to suit your bot instance.
-
-Example, inside your `user-config.yml` file. (!ENV "token" means that it will get the key "token" from environment variables)
-```yaml
-bot:
-  prefix: "pph-"
-  token: !ENV "token"
-
-database:
-  database:
-  name: !ENV "db_name"
-  host: !ENV "db_host"
-  user: !ENV "db_user"
-  password: !ENV "db_pass"
-  port: !ENV "db_port"
-
-api:
-  api_ninja: !ENV "api_ninja"
-
-guild:
-  staff_roles: [1063415177980170300] # make sure to change these to match your local development server
-  dev_help_forum: 1083303587389648926
-  log_channel: 1064597414440341575
-```
-Our configurations are loaded by startup. If you change any of your local configurations, you'd have to restart the bot. We have a `config.py` file where we load configurations into Python objects, for now it utilizes metaclasses (which is kind of overkill) but we can could change this to utilize [pydantic-settings](https://docs.pydantic.dev/latest/usage/pydantic_settings/) configuration loaders.
-
+We have a configurations file named `config.yml` inside the `config/` folder. Since all developers have their own instance of the bot, you ***have*** to copy it to the root folder of our project and edit it to match your test server environment.
+Our configurations are loaded by startup. If you change any of your local configurations, you'd have to restart the bot. We have a `config.py` file where we load configurations into Python objects, for now it utilizes metaclasses (which is kind of overkill) but we could change this to utilize [pydantic-settings](https://docs.pydantic.dev/latest/usage/pydantic_settings/) configuration loaders.
 
 Note: Not all configurations are in `config.yml`. Some are saved inside the database (mostly the configurations that can be modified while the bot is running). You can use the handler in `bot/database/config_auto.py` to get/set configurations saved in the database.
 
