@@ -9,7 +9,7 @@ Go to your project terminal and type `poetry install`, (BUT make sure you have p
 
 ## Configurations
 We have a configurations file named `config.yml` inside the `config/` folder. Since all developers have their own instance of the bot, you ***have*** to copy it to the root folder of our project and edit it to match your test server environment.
-Our configurations are loaded by startup. If you change any of your local configurations, you'd have to restart the bot. We have a `config.py` file where we load configurations into Python objects, for now it utilizes metaclasses (which is kind of overkill) but we could change this to utilize [pydantic-settings](https://docs.pydantic.dev/latest/usage/pydantic_settings/) configuration loaders.
+Our configurations are loaded by startup. If you change any of your local configurations, you'd have to restart the bot. We have a `config.py` file where we load configurations into Python objects.
 
 Note: Not all configurations are in `config.yml`. Some are saved inside the database (mostly the configurations that can be modified while the bot is running). You can use the handler in `src/data/admin/config_auto.py` to get/set configurations saved in the database.
 
@@ -60,10 +60,10 @@ We will store all discord UIs in `src/ui/` folder.
 - modals/ - All modals in here
 
 ## Database
-All database handlers are in `src/data/`
+All database handlers are in `src/data/` directory.
 
 ### Utilities
-All utilities are in `src/utils/`
+All utilities are in `src/utils/` directory.
 - [decorators.py](#decorators)
 - [utils.py](#utils)
 
