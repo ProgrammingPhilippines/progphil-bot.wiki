@@ -2,6 +2,7 @@
 ## Requirements
 - Python 3.10>
 - PostgreSQL
+- [Poetry](https://python-poetry.org/docs/#installing-with-pipx)
 
 ## After Cloning or Forking
 Go to your project terminal and type `poetry install`, (BUT make sure you have poetry installed or else it won't work. although).
@@ -10,21 +11,24 @@ Go to your project terminal and type `poetry install`, (BUT make sure you have p
 We have a configurations file named `config.yml` inside the `config/` folder. Since all developers have their own instance of the bot, you ***have*** to copy it to the root folder of our project and edit it to match your test server environment.
 Our configurations are loaded by startup. If you change any of your local configurations, you'd have to restart the bot. We have a `config.py` file where we load configurations into Python objects, for now it utilizes metaclasses (which is kind of overkill) but we could change this to utilize [pydantic-settings](https://docs.pydantic.dev/latest/usage/pydantic_settings/) configuration loaders.
 
-Note: Not all configurations are in `config.yml`. Some are saved inside the database (mostly the configurations that can be modified while the bot is running). You can use the handler in `bot/database/config_auto.py` to get/set configurations saved in the database.
+Note: Not all configurations are in `config.yml`. Some are saved inside the database (mostly the configurations that can be modified while the bot is running). You can use the handler in `src/data/admin/config_auto.py` to get/set configurations saved in the database.
 
 
 ## Environment Variables
-Create a `.env` file outside the bot folder. We have an .env.example file where you can check all the required environment variables.
+Create a `.env` file in the root folder. We have an .env.example file where you can check all the required environment variables.
 ```
 │   .gitignore
-│   config.yml
+└───config 
+│     └─config.yml
+│     └─dev-config.yml
 │   LICENSE.md
 │   poetry.lock
 │   pyproject.toml
 │   README.md
 │   .env  # <<< here
-└───bot
-    │   config.py
+└───src
+     └─bot
+        └─config.py
 
 ```
 
@@ -45,25 +49,26 @@ Make sure you have enabled **Developer Mode** on your discord account, you can s
 
 ## Database Migrations
 We also have a migration library, [yoyo](https://ollycope.com/software/yoyo/latest/).
-It automatically migrates your files when you run the bot (`poetry run python bot/main.py`)
+It automatically migrates your files when you run the bot (`poetry run progphil`).
 
 ## Cogs
-Inside `bot/cogs/` folder, we will put our Cogs in there. 
+Inside `src/cogs/` folder, we will put our Cogs in there. 
 
 ## Ui
-We will store all discord UIs in `bot/ui/` folder.
+We will store all discord UIs in `src/ui/` folder.
 - views/ - All views in here
 - modals/ - All modals in here
 
 ## Database
-All database handlers are in `bot/database/`
+All database handlers are in `src/data/`
 
 ### Utilities
+All utilities are in `src/utils/`
 - [decorators.py](#decorators)
 - [utils.py](#utils)
 
 ## Main file
-The only things we should put inside `main.py` are the things needed to setup the bot.
+The only things we should put inside `src/bot/main.py` are the things needed to setup the bot. FYI we didn't invoke the main/run function to run the bot this is intended because we are utilizing poetry to run the bot instead(check pyproject.toml file under `tool.poetry.scripts`).
 
 ### Styling
 - Follow [PEP8](https://peps.python.org/pep-0008/) standard styling.
@@ -94,25 +99,31 @@ Contents:
 A decorator for checking if the command invoker is a staff.
 ```py
 def is_staff():
-    """
+    """A decorator for checking if the
+    command invoker is a staff
+
     Example:
+    ```
         @is_staff()
         @command(description='Bans a member')
         @describe(member='the member to ban')
         async def ban(interaction: discord.Interaction, member: discord.Member):
             await interaction.response.send_message(f'Banned {member}')
+    ```
     """
-    def predicate(interaction: Interaction) -> bool:
+    async def predicate(interaction: Interaction[Bot]) -> bool:
+        guild_config = interaction.client.config.guild
         staff = False
 
-        for id_ in Moderation.staff_roles:
-            role = interaction.guild.get_role(id_) 
+        for id_ in guild_config.staff_roles:
+            role = interaction.guild.get_role(id_)
 
             if role in interaction.user.roles:
                 staff = True
-                break # Break the loop and continue the command if the invoker is a staff
+                break  # Break the loop and continue the comand if the invoker is a staff
 
         return staff
+
     return app_commands.check(predicate)
 ```
 
